@@ -182,3 +182,4 @@ cython_debug/
 # Project datasets
 data/raw/
 data/processed/
+.DS_Store
