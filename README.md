@@ -77,6 +77,18 @@ logic, and window functions to investigate:
 - Customer recency segmentation
 - Historical purchase intervals
 
+## Project Notebooks
+
+| Notebook | Description | Status |
+|---|---|---|
+| [01 - Data Exploration](notebooks/01_data_exploration.ipynb) | Dataset inspection, missing values, duplicates, and data quality assessment | Complete |
+| [02 - Data Cleaning](notebooks/02_data_cleaning.ipynb) | Transaction classification, preprocessing, and data validation | Complete |
+| [03 - SQL Analysis](notebooks/03_sql_analysis.ipynb) | Revenue trends, product performance, geographic analysis, and customer purchasing behavior | Complete |
+| 04 - Data Visualization | Visual exploration of key analytical findings | Planned |
+| 05 - Feature Engineering | Customer-level predictive feature development | Planned |
+| 06 - Predictive Modeling | Model training, comparison, and evaluation | Planned |
+
+
 ## Key Findings
 
 | Finding | Result |
